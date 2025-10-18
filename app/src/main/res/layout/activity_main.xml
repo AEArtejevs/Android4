@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    tools:context=".MainActivity"
+    android:background="#121212">
+
+    <!-- Display area -->
+    <LinearLayout
+        android:id="@+id/displayContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:gravity="end|bottom"
+        android:layout_gravity="top">
+
+        <TextView
+            android:id="@+id/expression"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textColor="#AAAAAA"
+            android:textSize="22sp" />
+
+        <TextView
+            android:id="@+id/result"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0"
+            android:textColor="#FFFFFF"
+            android:textSize="36sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Calculator grid -->
+    <GridLayout
+        android:id="@+id/gridLayout"
+        android:layout_width="411dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:background="#1E1E1E"
+        android:columnCount="4"
+        android:padding="8dp"
+        android:rowCount="5"
+        tools:layout_margin="5dp">
+
+        <Button
+            android:id="@+id/btnMS"
+            android:text="MS" />
+
+        <Button
+            android:id="@+id/btnMR"
+            android:text="MR" />
+
+        <Button
+            android:id="@+id/btnMC"
+            android:text="MC" />
+
+        <!-- Row 1 -->
+        <Button
+            android:id="@+id/btnClear"
+            android:text="C" />
+
+        <Button
+            android:id="@+id/btnParenthese1"
+            android:text="(" />
+
+        <Button
+            android:id="@+id/btnParentheses2"
+            android:text=")" />
+
+        <Button
+            android:id="@+id/btnPercent"
+            android:text="%" />
+
+
+        <!-- Row 2 -->
+
+        <Button
+            android:id="@+id/btnPlus"
+            android:text="+" />
+
+        <!-- Row 3 -->
+        <Button
+            android:id="@+id/btn1"
+            android:text="1" />
+
+        <Button
+            android:id="@+id/btn2"
+            android:text="2" />
+
+        <Button
+            android:id="@+id/btn3"
+            android:text="3" />
+
+        <Button
+            android:id="@+id/btnMinus"
+            android:text="−" />
+
+        <!-- Row 4 -->
+        <Button
+            android:id="@+id/btn4"
+            android:text="4" />
+
+        <Button
+            android:id="@+id/btn5"
+            android:text="5" />
+
+        <Button
+            android:id="@+id/btn6"
+            android:text="6" />
+
+        <Button
+            android:id="@+id/btnMultiply"
+            android:text="×" />
+
+        <!-- Row 5 -->
+        <Button
+            android:id="@+id/btn7"
+            android:text="7" />
+
+        <Button
+            android:id="@+id/btn8"
+            android:text="8" />
+
+        <Button
+            android:id="@+id/btn9"
+            android:text="9" />
+
+        <Button
+            android:id="@+id/btnDivide"
+            android:text="÷" />
+
+        <Button
+            android:id="@+id/btnDot"
+            android:text="." />
+
+        <Button
+            android:id="@+id/btn0"
+            android:text="0" />
+
+        <Button
+            android:id="@+id/btnEquals"
+            android:text="=" />
+
+        <Button
+            android:id="@+id/btnBackspace"
+            android:text="Back" />
+    </GridLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
